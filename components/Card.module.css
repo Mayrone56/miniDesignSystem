@@ -1,0 +1,19 @@
+.card {
+    background-color: var(--color-background);
+    border-radius: var(--border-radius-medium);
+    box-shadow: var(--shadow-medium);
+    padding: var(--spacing-large);
+    margin: var(--spacing-medium) 0;
+}
+
+.title {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    margin: 0 0 var(--spacing-medium) 0;
+    color: var(--color-text);
+}
+
+.content {
+    color: var(--color-text);
+}
