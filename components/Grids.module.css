@@ -1,0 +1,156 @@
+.grids {
+    padding: var(--spacing-large) 0;
+}
+
+.sectionTitle {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-medium);
+}
+
+.description {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xl);
+    line-height: var(--line-height-body);
+}
+
+.gridDemo {
+    margin-bottom: var(--spacing-medium);
+}
+
+.gridContainer {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-medium);
+}
+
+.gridColumn {
+    background-color: var(--color-primary);
+    border-radius: var(--border-radius-small);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+}
+
+.columnContent {
+    color: white;
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-bold);
+}
+
+.gridDescription {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.breakpoints {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-large);
+}
+
+.breakpoint {
+    text-align: center;
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+    background-color: var(--color-background);
+}
+
+.breakpoint h4 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-small) 0;
+}
+
+.breakpoint p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-small);
+    color: var(--color-neutral-dark);
+    margin: var(--spacing-small) 0 0 0;
+}
+
+.gridExamples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-large);
+}
+
+.example {
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+    background-color: var(--color-background);
+}
+
+.example h4 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-medium) 0;
+}
+
+.equalGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-medium);
+}
+
+.unequalGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-medium);
+}
+
+.autoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-medium);
+}
+
+.gridItem {
+    background-color: var(--color-secondary);
+    color: white;
+    padding: var(--spacing-medium);
+    border-radius: var(--border-radius-small);
+    text-align: center;
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-bold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+}
+
+.guidelines h3 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-top: var(--spacing-large);
+    margin-bottom: var(--spacing-medium);
+}
+
+.guidelines p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    line-height: var(--line-height-body);
+    margin: 0 0 var(--spacing-medium) 0;
+}

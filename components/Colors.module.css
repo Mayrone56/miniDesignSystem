@@ -1,0 +1,77 @@
+.colors {
+    padding: var(--spacing-large) 0;
+}
+
+.sectionTitle {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-medium);
+}
+
+.description {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xl);
+    line-height: var(--line-height-body);
+}
+
+.colorGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-large);
+    margin-bottom: var(--spacing-xl);
+}
+
+.colorSwatch {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-medium);
+}
+
+.colorBox {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--border-radius-medium);
+    border: 1px solid var(--color-neutral-dark);
+    flex-shrink: 0;
+}
+
+.colorInfo {
+    flex: 1;
+}
+
+.colorValue {
+    font-family: 'Courier New', monospace;
+    font-size: var(--font-size-small);
+    background-color: var(--color-neutral);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: var(--border-radius-small);
+    display: block;
+    margin-bottom: var(--spacing-small);
+}
+
+.colorDescription {
+    font-size: var(--font-size-small);
+    color: var(--color-neutral-dark);
+    margin: 0;
+}
+
+.guidelines h3 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-top: var(--spacing-large);
+    margin-bottom: var(--spacing-medium);
+}
+
+.guidelines p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    line-height: var(--line-height-body);
+    margin: 0 0 var(--spacing-medium) 0;
+}

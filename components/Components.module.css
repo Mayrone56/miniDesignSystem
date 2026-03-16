@@ -1,0 +1,76 @@
+.components {
+    padding: var(--spacing-large) 0;
+}
+
+.sectionTitle {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-medium);
+}
+
+.description {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xl);
+    line-height: var(--line-height-body);
+}
+
+.componentShowcase {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-large);
+}
+
+.componentExample {
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+    background-color: var(--color-background);
+}
+
+.formGroup {
+    margin-bottom: var(--spacing-medium);
+}
+
+.label {
+    display: block;
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-small);
+}
+
+.radioGroup {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-small);
+}
+
+.componentDescription {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-small);
+    color: var(--color-neutral-dark);
+    margin: var(--spacing-medium) 0 0 0;
+    line-height: var(--line-height-body);
+}
+
+.guidelines h3 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-top: var(--spacing-large);
+    margin-bottom: var(--spacing-medium);
+}
+
+.guidelines p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    line-height: var(--line-height-body);
+    margin: 0 0 var(--spacing-medium) 0;
+}

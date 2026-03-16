@@ -1,0 +1,180 @@
+.spacing {
+    padding: var(--spacing-large) 0;
+}
+
+.sectionTitle {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-medium);
+}
+
+.description {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xl);
+    line-height: var(--line-height-body);
+}
+
+.spacingGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-large);
+    margin-bottom: var(--spacing-large);
+}
+
+.spacingItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-medium);
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+    background-color: var(--color-background);
+}
+
+.spacingVisual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background-color: var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+}
+
+.spacingBox {
+    background-color: var(--color-primary);
+    border-radius: var(--border-radius-small);
+}
+
+.spacingInfo {
+    flex: 1;
+}
+
+.spacingName {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-small) 0;
+}
+
+.spacingValue {
+    font-family: 'Courier New', monospace;
+    font-size: var(--font-size-small);
+    background-color: var(--color-neutral);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: var(--border-radius-small);
+    display: block;
+    margin-bottom: var(--spacing-small);
+}
+
+.spacingDescription {
+    font-size: var(--font-size-small);
+    color: var(--color-neutral-dark);
+    margin: 0;
+}
+
+.examples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-large);
+}
+
+.example {
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+    background-color: var(--color-background);
+}
+
+.example h4 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-medium) 0;
+}
+
+.buttonExample {
+    margin-bottom: var(--spacing-medium);
+}
+
+.demoButton {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    padding: var(--spacing-medium) var(--spacing-large);
+    border-radius: var(--border-radius-medium);
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    cursor: pointer;
+}
+
+.cardExample {
+    margin-bottom: var(--spacing-medium);
+}
+
+.demoCard {
+    background-color: var(--color-background);
+    border: 1px solid var(--color-neutral);
+    border-radius: var(--border-radius-medium);
+    padding: var(--spacing-large);
+}
+
+.demoCard h5 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin: 0 0 var(--spacing-medium) 0;
+}
+
+.demoCard p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    margin: 0;
+}
+
+.formExample {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+}
+
+.demoInput {
+    width: 100%;
+    padding: var(--spacing-medium);
+    border: 1px solid var(--color-neutral-dark);
+    border-radius: var(--border-radius-medium);
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+}
+
+.example p {
+    font-size: var(--font-size-small);
+    color: var(--color-neutral-dark);
+    margin: 0;
+}
+
+.guidelines h3 {
+    font-family: var(--font-family-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-top: var(--spacing-large);
+    margin-bottom: var(--spacing-medium);
+}
+
+.guidelines p {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    color: var(--color-text);
+    line-height: var(--line-height-body);
+    margin: 0 0 var(--spacing-medium) 0;
+}
