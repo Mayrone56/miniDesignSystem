@@ -3,6 +3,13 @@
   margin: 0 auto;
   padding: var(--spacing-large);
   font-family: var(--font-family-body);
+  /* background: rgba(255, 255, 255, 0.95); */
+  border-radius: var(--border-radius-large);
+  /* box-shadow: var(--shadow-medium); */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .title {
@@ -12,4 +19,5 @@
   color: var(--color-text);
   text-align: center;
   margin-bottom: var(--spacing-xl);
+  color: var(--color-background);
 }
